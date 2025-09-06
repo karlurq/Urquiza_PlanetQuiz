@@ -1,0 +1,36 @@
+<resources>
+
+    <string name="app_name">Planet Quiz</string>
+
+
+    <string name="question_largest">What is the largest planet?</string>
+    <string name="question_most_moons">Which planet has the most moons?</string>
+    <string name="question_spins_side">Which planet spins on its side?</string>
+
+
+    <string name="planet_mercury">MERCURY</string>
+    <string name="planet_venus">VENUS</string>
+    <string name="planet_earth">EARTH</string>
+    <string name="planet_mars">MARS</string>
+    <string name="planet_jupiter">JUPITER</string>
+    <string name="planet_saturn">SATURN</string>
+    <string name="planet_uranus">URANUS</string>
+    <string name="planet_neptune">NEPTUNE</string>
+
+
+    <string name="answer_largest">
+        CORRECT! Jupiter is the largest planet and is 2.5 times the mass of all the other planets put together. Saturn has the most moons and has 82 moons. Uranus spins on its side with its axis at nearly a right angle to the Sun.</string>
+
+    <string name="answer_most_moons">
+        CORRECT! Saturn has the most moons and has 82 moons.
+Saturn’s moons range from tiny moonlets only a few kilometers across to Titan, which is larger than Mercury.
+    </string>
+
+    <string name="answer_spins_side">
+        CORRECT! Uranus spins on its side with its axis at nearly a right angle to the Sun.
+This extreme tilt may have been caused by a massive collision long ago, making Uranus unique among the planets in its sideways rotation.
+    </string>
+
+
+    <string name="answer_incorrect">Sorry, that’s not correct. Try again!</string>
+</resources>
